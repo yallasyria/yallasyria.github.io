@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="الموقع الشخصي لمحمد بشير سيجري، مهتم بالبرمجة والتقنية والذكاء الاصطناعي والتصميم والعمل المجتمعي.">
+
+<meta name="author" content="Mohammad Bashir Syjari">
+
+<title>محمد بشير سيجري | الموقع الشخصي</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #071b2b;
+    color: #eef7fb;
+    line-height: 1.9;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    padding: 25px 0;
+    border-bottom: 1px solid #244254;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #22b8c7;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #d4e4ed;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #22b8c7;
+}
+
+.hero {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero .tag {
+    color: #22b8c7;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    margin: 15px 0;
+}
+
+.hero h2 {
+    color: #22b8c7;
+    font-size: 23px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 20px auto;
+    color: #a9c0cc;
+}
+
+.button {
+    display: inline-block;
+    background: #22b8c7;
+    color: #071b2b;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+section {
+    padding: 65px 0;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #22b8c7;
+    margin-bottom: 25px;
+}
+
+.about {
+    background: #0d293b;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.about p {
+    color: #c5d6df;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #0d293b;
+    border: 1px solid #244254;
+    padding: 25px;
+    border-radius: 13px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #22b8c7;
+}
+
+.card h3 {
+    color: #22b8c7;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #b6cbd5;
+    font-size: 15px;
+}
+
+.social {
+    text-align: center;
+    background: #0d293b;
+    border-radius: 15px;
+    padding: 40px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #244254;
+    color: #a9c0cc;
+    font-size: 13px;
+}
+
+@media(max-width:600px) {
+    nav {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+    <div class="logo">Mohammad Syjari</div>
+
+    <nav>
+        <a href="#about">من أنا</a>
+        <a href="#skills">المهارات</a>
+        <a href="#activities">الأنشطة</a>
+        <a href="#contact">التواصل</a>
+    </nav>
+</div>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="container">
+
+    <span class="tag">مرحباً بك في موقعي الشخصي</span>
+
+    <h1>محمد بشير سيجري</h1>
+
+    <h2>البرمجة | التقنية | التصميم | العمل المجتمعي</h2>
+
+    <p>
+    مهتم بالتكنولوجيا والبرمجة والذكاء الاصطناعي،
+    وأسعى إلى تطوير مهاراتي والمشاركة في المبادرات
+    التقنية والمجتمعية والتدريبية.
+    </p>
+
+    <a href="#about" class="button">اكتشف المزيد</a>
+
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+
+    <h2 class="section-title">من أنا؟</h2>
+
+    <div class="about">
+    <p>
+    محمد بشير سيجري، مهتم بمجالات البرمجة والتكنولوجيا
+    والتصميم والعمل المجتمعي.
+
+    أشارك في عدد من المبادرات والفرق التطوعية والتقنية،
+    وأسعى إلى الجمع بين المعرفة التقنية والعمل الجماعي
+    وتطوير المهارات.
+
+    أؤمن بأهمية التعلم المستمر وتبادل الخبرات
+    والمساهمة في بناء مجتمع تقني أكثر تطوراً.
+    </p>
+    </div>
+
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+
+    <h2 class="section-title">مجالات الاهتمام والمهارات</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>البرمجة</h3>
+            <p>
+            الاهتمام بتطوير البرمجيات والتطبيقات
+            والتعرف على التقنيات الحديثة.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>التصميم الغرافيكي</h3>
+            <p>
+            التصميم البصري وصناعة المحتوى
+            وتطوير الهوية البصرية.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>التصوير</h3>
+            <p>
+            التصوير الفوتوغرافي والتوثيق البصري
+            وصناعة المحتوى المرئي.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>الذكاء الاصطناعي</h3>
+            <p>
+            متابعة تقنيات الذكاء الاصطناعي
+            واستكشاف تطبيقاته المختلفة.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<section id="activities">
+<div class="container">
+
+    <h2 class="section-title">العضويات والأنشطة</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>SAIC</h3>
+            <p>
+            عضو في مجتمع الذكاء الاصطناعي السوري
+            Syrian AI Community.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>منصة أترجة الأدب</h3>
+            <p>
+            إداري ومساهم في العمل المجتمعي
+            والثقافي والأدبي.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>فريق يلا سوريا</h3>
+            <p>
+            إداري ومشارك في الأنشطة والمبادرات
+            المجتمعية.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>فريق تقني في إدلب</h3>
+            <p>
+            المشاركة ضمن فريق يهتم بالمجالات
+            التقنية والبرمجية.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<section id="certificates">
+<div class="container">
+
+    <h2 class="section-title">الشهادات والتدريب</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Graphic Design</h3>
+            <p>شهادات في مجال التصميم الغرافيكي.</p>
+        </div>
+
+        <div class="card">
+            <h3>Photography</h3>
+            <p>شهادات في مجال التصوير الفوتوغرافي.</p>
+        </div>
+
+        <div class="card">
+            <h3>جهات تدريبية مختلفة</h3>
+            <p>
+            المشاركة في مسارات تدريبية
+            وتطوير المهارات واكتساب الخبرات.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+
+    <div class="social">
+
+        <h2 class="section-title">لنتواصل</h2>
+
+        <p>
+        يسعدني التواصل وتبادل الخبرات
+        والتعاون في المشاريع والمبادرات.
+        </p>
+
+        <a class="button"
+        href="https://www.instagram.com/mohammad.syjari12/"
+        target="_blank"
+        rel="noopener">
+        Instagram
+        </a>
+
+    </div>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+    © 2026 Mohammad Bashir Syjari
+    <br>
+    جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
